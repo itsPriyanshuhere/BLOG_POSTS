@@ -1,0 +1,29 @@
+{
+  "name": "project-blog",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "new-component": "new-component"
+  },
+  "dependencies": {
+    "bright": "1.0.0",
+    "clsx": "1.2.1",
+    "date-fns": "2.30.0",
+    "eslint": "8.43.0",
+    "eslint-config-next": "13.4.6",
+    "framer-motion": "^12.38.0",
+    "gray-matter": "4.0.3",
+    "js-cookie": "3.0.5",
+    "motion": "12.26.2",
+    "new-component": "5.0.2",
+    "next": "^15.0.4",
+    "next-mdx-remote": "5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-feather": "2.0.10"
+  }
+}
